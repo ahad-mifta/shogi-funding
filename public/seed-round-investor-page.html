@@ -59,6 +59,9 @@ letter-spacing:.075em;
 text-decoration:none;
 
 text-transform:none}
+.wordmark img{display:block;
+width:180px;
+height:auto}
 
 .hero{padding:120px 0 92px;
 
@@ -430,7 +433,7 @@ section{padding:62px 0}
 <body>
 <nav class="nav">
 <div class="wrap">
-<a class="wordmark" href="/" >SHOGI Systems, Inc.</a>
+<a class="wordmark" href="/" aria-label="SHOGI Systems, Inc. home"><img src="/Logo.png" alt="SHOGI Systems, Inc."></a>
 </div>
 </nav>
 <main>
@@ -440,9 +443,9 @@ section{padding:62px 0}
 <h1>Cryptographic Authority Infrastructure for Autonomous Systems.</h1>
 <p class="hero-copy">SHOGI is building post-quantum cryptographic authority for Agentic AI, IoT, and Physical AI so that no critical action runs without proven authority.</p>
 <div class="actions"> 
-<a class="button primary" href="/SHOGI-Seed-Round-Deck.pdf" target="_blank" rel="noopener">View the 9-slide investor deck</a>
-<a class="button primary" href="/SHOGI Strategic Overview.pdf" target="_blank" rel="noopener">Read the Strategic Overview</a>
-<a class="button primary" href="/SHOGI_The_Authority_Layer_Web_Version_Draft7_November_2_2026.pdf" target="_blank" rel="noopener">Read the Authority Layer: SHOGI vs. 20 Existing Platforms</a>
+<a class="button primary" href="/SHOGI Pitch Deck.pdf" target="_blank" rel="noopener">The investor deck</a>
+<a class="button primary" href="/SHOGI Strategic Overview.pdf" target="_blank" rel="noopener">The Strategic Overview</a>
+<a class="button primary" href="/SHOGI - The Authority Layer.pdf" target="_blank" rel="noopener">The Authority Layer</a>
 </div>
 </div>
 </header>
@@ -459,8 +462,8 @@ section{padding:62px 0}
 <h2 class="one-line-title">Build the authority layer. Become a strategic acquisition target.</h2>
 <div class="problem-panel">
 <p>Autonomous AI systems need more than intelligence. They need enforceable limits on what they may and may not do. SHOGI is building the cryptographic authority layer that keeps consequential actions under independent control. </p>
-<p>Twenty existing platforms already compete to control what AI agents can access. Almost none proves, at the moment of action, that the right people approved that specific action. The access layer is crowded. The authority layer is almost empty. </p>
-<p>We believe this layer will become essential infrastructure for companies deploying autonomous systems. By building it early, SHOGI aims to become a strategic acquisition target for strategic buyers that need to embed trusted authority into their own offerings: leading AI providers, hyperscalers, global systems integrators, security platforms, industrial technology leaders, and chipmakers.
+<p>Existing platforms already compete to control what AI agents can access. Almost none proves, at the moment of action, that the right people approved that specific action. The access layer is crowded. The authority layer is unclaimed. </p>
+<p>We believe this layer will become essential infrastructure for companies deploying autonomous systems. By building it early, SHOGI aims to become an acquisition target for strategic buyers that need to embed trusted authority into their own offerings: leading AI providers, hyperscalers, global systems integrators, security platforms, industrial technology leaders, and chipmakers.
 </p>
 <div class="critical">The opportunity: a foundational layer for autonomous AI,<br> not another security feature.</div>
 </div>
@@ -473,7 +476,7 @@ section{padding:62px 0}
 <div class="body-copy">
 <p>SHOGI combines two inputs. Policy defines what the user expects the agent to do. STPA-Sec constraints define what the agent is not permitted to do. Together they are encoded as an ordered identity inside a SHOGI Identity-Based Encryption (IBE) key, built on post-quantum Learning With Errors (LWE) cryptography, with signcryption built in.</p>
 <p>SHOGI builds its own agents and equips the systems they act on with SHOGI enforcement software: servers, satellites, drones, critical infrastructure, smart cities, industrial IoT, and physical AI. The agent’s key sets the outer limits: an action outside policy, or against STPA-Sec constraints, is outside what the key can authorize. Within those limits, every critical action needs a one-time permit for that exact action, approved by a quorum. On the protected system, a designated driver that runs no AI holds the real credentials, checks the permit, performs the action once and signs a receipt. The agent never holds the power to act alone.</p>
-<p>STPA-Sec (System-Theoretic Process Analysis for Security) was created by SHOGI advisor and STPA-Sec Integration Lead Dr. William “Dollar” Young, a retired USAF Colonel. It identifies the losses a mission cannot accept and derives the constraints that forbid the actions leading to them. It is used at U.S. Cyber Command and in security engineering for the U.S. Air Force’s Sentinel intercontinental ballistic missile program, and Dollar’s work has contributed to NSA-sponsored research on AI mission assurance that incorporates it. The supporting Syracuse University paper is linked from slide 2 of the investor deck.</p>
+<p>STPA-Sec (System-Theoretic Process Analysis for Security) was created by SHOGI advisor and STPA-Sec Integration Lead Dr. William “Dollar” Young, a retired USAF Colonel. It identifies the losses a mission cannot accept and derives the constraints that forbid the actions leading to them. It is used at U.S. Cyber Command and in security engineering for the U.S. Air Force’s Sentinel intercontinental ballistic missile program, and Dollar’s work has contributed to NSA-sponsored research on AI mission assurance that incorporates it.</p>
 <p>Dollar established the 350th Spectrum Warfare Wing. He participated in the Defense Advanced Research Projects Agency’s Information Science and Technology Study Group and is currently developing the protection plan for the Pentagon’s AI-assisted classification-management pilot.</p>
 <p>The SHOGI team has reviewed twenty existing platforms to identify possible design partners, including multiple companies that also use cryptography. These companies primarily authenticate, meaning a signed token says who the agent is and what it may access. SHOGI adds a signed, one-time permit that proves that this exact action was approved by the right parties, and the system that acts checks it before anything happens. Every identity, across groups and sub-agents, is tied back to the human who created it. Ordered identities and signcryption, a single process that performs both encryption and authentication, make that possible. A few platforms have started to sign approvals. In our review, none yet does it in production, and none combines it with rules derived from safety analysis and post-quantum cryptography.</p>
 <p>Even if an autonomous system’s decision-making is manipulated, protected actions still require valid cryptographic authority, enforced by the system being acted on rather than by the agent. No valid authority means no execution.</p>
@@ -513,10 +516,10 @@ section{padding:62px 0}
 <aside class="card" aria-labelledby="inv-materials">
 <p class="eyebrow" id="inv-materials">Investor materials</p>
 <h3>Start with the deck. Go deeper with the Strategic Overview and The Authority Layer.</h3>
-<p>The nine-slide deck covers the problem, SHOGI’s cryptographic architecture, patent position, team, advisors, and strategic opportunity. The Strategic Overview explains why autonomous AI needs an authority layer enforced before execution. The Authority Layer compares SHOGI with twenty existing platforms, from Okta, AWS, and Cyera to early-stage startups, and shows why the authority layer is still almost empty.</p>
-<a class="btn-solid" href="/SHOGI-Seed-Round-Deck.pdf" target="_blank" rel="noopener">Open the Investor Deck</a>
-<a class="btn-solid" href="/SHOGI Strategic Overview.pdf" target="_blank" rel="noopener">Read the Strategic Overview</a>
-<a class="btn-solid" href="/SHOGI_The_Authority_Layer_Web_Version_Draft7_November_2_2026.pdf" target="_blank" rel="noopener">Read the Authority Layer</a>
+<p>The deck covers the problem, SHOGI’s cryptographic architecture, patent position, team, advisors, and strategic opportunity. The Strategic Overview explains why autonomous AI needs an authority layer enforced before execution. The Authority Layer compares SHOGI with twenty existing platforms, from Okta, AWS, and Cyera to early-stage startups, and shows why the authority layer is still almost empty.</p>
+<a class="btn-solid" href="/SHOGI Pitch Deck.pdf" target="_blank" rel="noopener">The Investor Deck</a>
+<a class="btn-solid" href="/SHOGI Strategic Overview.pdf" target="_blank" rel="noopener">The Strategic Overview</a>
+<a class="btn-solid" href="/SHOGI - The Authority Layer.pdf" target="_blank" rel="noopener">The Authority Layer</a>
 </aside>
 </div>
 </section>

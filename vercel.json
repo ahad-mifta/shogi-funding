@@ -6,7 +6,7 @@
       "use": "@vercel/node",
       "config": {
         "includeFiles": [
-          "public/SHOGI-Seed-Round-Deck.pdf"
+          "public/SHOGI Pitch Deck.pdf"
         ]
       }
     }

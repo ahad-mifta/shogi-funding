@@ -6,9 +6,9 @@ const crypto = require('crypto');
 
 const app = express();
 const publicDirectory = path.join(__dirname, 'public');
-const investorDeckPath = path.join(publicDirectory, 'SHOGI-Seed-Round-Deck.pdf');
+const investorDeckPath = path.join(publicDirectory, 'SHOGI Pitch Deck.pdf');
 const passwordProtectionPagePath = path.join(publicDirectory, 'password-protection.html');
-const seedRoundPassword = process.env.SEED_ROUND_PASSWORD || 'SHOGIAuthority!26';
+const seedRoundPassword = process.env.SEED_ROUND_PASSWORD || '1nvest!nAuthority2027';
 const accessCookieName = 'shogi_seed_round_access';
 const accessCookieMaxAge = 8 * 60 * 60 * 1000;
 
@@ -64,7 +64,7 @@ app.get(['/', '/seed-round-investor-page', '/seed-round-investor-page.html'], re
   await sendHtmlWithInsights(res, seedRoundPagePath);
 });
 
-app.get('/SHOGI-Seed-Round-Deck.pdf', requireSeedRoundAccess, (req, res) => {
+app.get('/SHOGI Pitch Deck.pdf', requireSeedRoundAccess, (req, res) => {
   res.sendFile(investorDeckPath);
 });
 
